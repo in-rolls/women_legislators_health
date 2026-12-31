@@ -1,0 +1,3 @@
+Source: https://doi.org/10.3886/E114855V1
+Local path: upstream/icpsr_114855_v1/114855-V1.zip
+SHA-256: 782446fef4dd1dccc94168bb81be1d3ad904f85b02f22220ad7ef103fd1b0994
