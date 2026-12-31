@@ -1,0 +1,1 @@
+Original workflow blocked before execution. Readme.pdf specifies Stata 10 or 11 with the data and scripts together and a local directory set. No Stata executable on PATH. No original script ran. No patch, seed, original output or execution failure is inferred. The intake date is the date of local source verification.
