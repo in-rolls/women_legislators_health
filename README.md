@@ -22,6 +22,10 @@
 
 Only four districts change the instrument. The R bank estimate changes sign when district 1332 is omitted. The printed regression remains unresolved.
 
+[Sensitivity to district controls](https://github.com/in-rolls/women_legislators_health/issues/10) · [PR 12](https://github.com/in-rolls/women_legislators_health/pull/12) · [Files](findings/f005_district_effects/README.md)
+
+Dropping district indicators moves the bank estimate from −11.10 to −1.23 and the community health center estimate from +0.37 to +0.39 in R.
+
 ## Reproduce
 
 Run `./reproduction/run.sh` with shasum. This verifies and extracts the [unaltered ICPSR V1 archive](upstream/icpsr_114855_v1/114855-V1.zip) and reruns the selected models. The American Economic Association’s LICENSE.txt inside the ZIP specifies BSD terms for software and CC BY 4.0 for data and other materials.
