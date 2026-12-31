@@ -16,7 +16,11 @@
 | 2 | [Visits above nine](https://github.com/in-rolls/women_legislators_health/issues/4) · [PR 5](https://github.com/in-rolls/women_legislators_health/pull/5) · [Files](findings/f002_prenatal_visits/README.md) | Excluding, capping and retaining high reports yield +0.277, +0.129 and −0.063 visits per ten-point seat increase. All intervals include zero. |
 | 3 | [In-village facilities](https://github.com/in-rolls/women_legislators_health/issues/6) · [PR 7](https://github.com/in-rolls/women_legislators_health/pull/7) · [Files](findings/f003_facility_codes/README.md) | The distance threshold omits 291 in-village banks. Including code 95 changes recorded coverage from 28.31% to 46.98%. |
 
-### Open question
+### Open questions
+
+[Published coefficients and model fit](https://github.com/in-rolls/women_legislators_health/issues/11) · [PR 13](https://github.com/in-rolls/women_legislators_health/pull/13) · [Files](findings/f006_table_fit/README.md)
+
+The ten means match. At the published slopes, seven R² values fall outside rounding bounds under the archived design.
 
 [District variation in close wins](https://github.com/in-rolls/women_legislators_health/issues/8) · [PR 9](https://github.com/in-rolls/women_legislators_health/pull/9) · [Files](findings/f004_facility_support/README.md)
 
