@@ -13,7 +13,7 @@
 | Rank | Finding and evidence | Implication |
 |---|---|---|
 | 1 | [Completed months at death](https://github.com/in-rolls/women_legislators_health/issues/2) · [PR 3](https://github.com/in-rolls/women_legislators_health/pull/3) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f001_mortality_windows/findings/f001_mortality_windows) | Using strict cutoffs changes the neonatal estimate from −20.61 to −15.94 and infant estimate from −19.16 to −25.49 per 1,000. Both remain negative. |
-| 2 | [Visits above nine](https://github.com/in-rolls/women_legislators_health/issues/4) · [PR 5](https://github.com/in-rolls/women_legislators_health/pull/5) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f002_prenatal_visits/findings/f002_prenatal_visits) | Excluding, capping and retaining high reports yield +0.277, +0.129 and −0.063 visits per ten-point seat increase. All intervals include zero. |
+| 2 | [Visits above nine](https://github.com/in-rolls/women_legislators_health/issues/4) · [PR 5](https://github.com/in-rolls/women_legislators_health/pull/5) · [Files](findings/f002_prenatal_visits/README.md) | Excluding, capping and retaining high reports yield +0.277, +0.129 and −0.063 visits per ten-point seat increase. All intervals include zero. |
 | 3 | [In-village facilities](https://github.com/in-rolls/women_legislators_health/issues/6) · [PR 7](https://github.com/in-rolls/women_legislators_health/pull/7) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f003_facility_codes/findings/f003_facility_codes) | The distance threshold omits 291 in-village banks. Including code 95 changes recorded coverage from 28.31% to 46.98%. |
 
 ### Open question
