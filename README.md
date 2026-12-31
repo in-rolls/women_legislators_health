@@ -6,6 +6,22 @@
 
 **Coverage.** 26 numbered exhibits mapped. Of 16 selected estimate, standard error and sample comparisons, 6 match all three and 10 differ on at least one. Readme.pdf specifies Stata 10 or 11 with the data and scripts together and a local directory set. No Stata executable on PATH. This is a local assessment of the available materials. No native run is certified.
 
+## Findings
+
+[PR 1](https://github.com/in-rolls/women_legislators_health/pull/1) records the baseline. Each check starts from that comparison. The ranking prioritizes consequences for the main claim, then secondary outcomes and reporting details. Unresolved explanations are listed separately.
+
+| Rank | Finding and evidence | Implication |
+|---|---|---|
+| 1 | [Completed months at death](https://github.com/in-rolls/women_legislators_health/issues/2) · [PR 3](https://github.com/in-rolls/women_legislators_health/pull/3) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f001_mortality_windows/findings/f001_mortality_windows) | Using strict cutoffs changes the neonatal estimate from −20.61 to −15.94 and infant estimate from −19.16 to −25.49 per 1,000. Both remain negative. |
+| 2 | [Visits above nine](https://github.com/in-rolls/women_legislators_health/issues/4) · [PR 5](https://github.com/in-rolls/women_legislators_health/pull/5) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f002_prenatal_visits/findings/f002_prenatal_visits) | Excluding, capping and retaining high reports yield +0.277, +0.129 and −0.063 visits per ten-point seat increase. All intervals include zero. |
+| 3 | [In-village facilities](https://github.com/in-rolls/women_legislators_health/issues/6) · [PR 7](https://github.com/in-rolls/women_legislators_health/pull/7) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f003_facility_codes/findings/f003_facility_codes) | The distance threshold omits 291 in-village banks. Including code 95 changes recorded coverage from 28.31% to 46.98%. |
+
+### Open question
+
+[District variation in close wins](https://github.com/in-rolls/women_legislators_health/issues/8) · [PR 9](https://github.com/in-rolls/women_legislators_health/pull/9) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f004_facility_support/findings/f004_facility_support)
+
+Only four districts change the instrument. The R bank estimate changes sign when district 1332 is omitted. The printed regression remains unresolved.
+
 ## Reproduce
 
 Run `./reproduction/run.sh` with shasum. This verifies and extracts the [unaltered ICPSR V1 archive](upstream/icpsr_114855_v1/114855-V1.zip) and reruns the selected models. The American Economic Association’s LICENSE.txt inside the ZIP specifies BSD terms for software and CC BY 4.0 for data and other materials.
