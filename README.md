@@ -42,3 +42,7 @@ for script in findings/*/check.R; do
   Rscript --vanilla "$script" || exit 1
 done
 ```
+
+### Measure state and district influence on the health estimates
+
+[Omitting state code 20 changes the prenatal visits estimate from +0.28 to −0.74 per ten percentage points of women's seat share. Both mortality estimates stay negative after every state deletion.](findings/f005_influence/README.md) · [Issue 15](https://github.com/in-rolls/women_legislators_health/issues/15)
