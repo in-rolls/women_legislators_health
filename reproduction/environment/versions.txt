@@ -1,0 +1,7 @@
+R 4.6.0
+testthat 3.3.2
+fixest 0.14.2
+dplyr 1.2.1
+digest 0.6.39
+haven 2.5.5
+No random draws. No Stata executable found in the local environment.

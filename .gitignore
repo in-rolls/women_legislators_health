@@ -1,0 +1,5 @@
+/data/derived/
+/data/external/
+.DS_Store
+.Rhistory
+.RData
