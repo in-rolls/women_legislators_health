@@ -18,7 +18,7 @@
 
 ### Open question
 
-[District variation in close wins](https://github.com/in-rolls/women_legislators_health/issues/8) · [PR 9](https://github.com/in-rolls/women_legislators_health/pull/9) · [Files](https://github.com/in-rolls/women_legislators_health/tree/f004_facility_support/findings/f004_facility_support)
+[District variation in close wins](https://github.com/in-rolls/women_legislators_health/issues/8) · [PR 9](https://github.com/in-rolls/women_legislators_health/pull/9) · [Files](findings/f004_facility_support/README.md)
 
 Only four districts change the instrument. The R bank estimate changes sign when district 1332 is omitted. The printed regression remains unresolved.
 
