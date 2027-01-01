@@ -8,10 +8,12 @@ Bhalotra and Clots-Figueras study state legislators, outside the village quota c
 
 The archived `table7.do` sets `AntVisits` to missing above nine. Capping at nine keeps the observations while limiting their influence. The final comparison restores the original counts. The intervals are −0.050 to +0.605, −0.194 to +0.452 and −0.376 to +0.249 visits respectively.
 
-Source keys in the [deposit](../../upstream/icpsr_114855_v1/114855-V1.zip) are `Data/DB1r.dta`, `AntVisits` and `dofiles/table7.do`.
+Source keys in the [deposit](https://doi.org/10.3886/E114855V1) are `Data/DB1r.dta`, `AntVisits` and `dofiles/table7.do`.
 
 ## Reproduce
 
 From the root, follow the [baseline instructions](../../README.md#reproduce) and run `Rscript --vanilla findings/f002_prenatal_visits/check.R`. The [script](check.R) rebuilds these results and runs the assertions at the end. The [baseline ledger](../../reproduction/exhibits.csv) distinguishes the source workflow from independent calculations.
 
 [bhalotra](results/bhalotra.csv)
+
+[Source excerpts and implications](../../evidence/README.md)

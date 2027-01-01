@@ -1,5 +1,7 @@
 # Health and the Political Agency of Women
 
+[Source excerpts and implications](evidence/README.md)
+
 [Bhalotra and Clots-Figueras (2014), AEJ Economic Policy](https://doi.org/10.1257/pol.6.2.164) · [Exhibit ledger](reproduction/exhibits.csv) · [Original source](https://doi.org/10.3886/E114855V1)
 
 **How sensitive is the mortality result to the age cutoff?** Both estimates remain negative when deaths at the boundary are excluded. The first-month estimate shrinks and the first-year estimate grows. These are state legislative elections.
@@ -31,9 +33,11 @@ Only four districts change the instrument. The R bank estimate changes sign when
 
 ## Reproduce
 
-Run `./reproduction/run.sh` with shasum. This verifies and extracts the [unaltered ICPSR V1 archive](upstream/icpsr_114855_v1/114855-V1.zip) and reruns the selected models. The American Economic Association’s LICENSE.txt inside the ZIP specifies BSD terms for software and CC BY 4.0 for data and other materials.
+Download [ICPSR study 114855, version 1](https://doi.org/10.3886/E114855V1) as a ZIP. Save the unmodified file at `upstream/icpsr_114855_v1/114855-V1.zip` or pass its path to `./reproduction/run.sh`. The [source manifest](upstream/icpsr_114855_v1/114855-V1.zip.source.txt) gives the expected digest. Individual records stay local.
 
-Use the [recorded environment](reproduction/environment/versions.txt) and run commands from the repository root. [Coverage and tolerances](reproduction/README.md) · [Earlier review](https://github.com/in-rolls/quota_spending_review/tree/8317c790dac1be69b4662f7d05229618585f4b0d). The tag `upstream_v1` identifies the archive or intake manifest.
+Run `./reproduction/run.sh` with shasum. This verifies and extracts the [unaltered ICPSR V1 archive](https://doi.org/10.3886/E114855V1) and reruns the selected models. The American Economic Association’s LICENSE.txt inside the ZIP specifies BSD terms for software and CC BY 4.0 for data and other materials.
+
+Use the [recorded environment](reproduction/environment/versions.txt) and run commands from the repository root. [Coverage and tolerances](reproduction/README.md) · [Earlier review](https://github.com/in-rolls/quota_spending_review/tree/8317c790dac1be69b4662f7d05229618585f4b0d). The tag `upstream_v1` identifies the intake manifest.
 
 Install R with testthat, fixest, dplyr, digest and haven. After the baseline above succeeds, run every finding from the repository root. The loop stops at the first failed check.
 

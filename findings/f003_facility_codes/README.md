@@ -8,10 +8,12 @@ Bhalotra and Clots-Figueras study state legislators, outside the village quota c
 
 The published Table 8 coefficient remains unresolved. These counts alone cannot establish the direction of the policy effect.
 
-Source keys in the [deposit](../../upstream/icpsr_114855_v1/114855-V1.zip) are `Data/DB2.dta`, `d_bank`, `d_postoff`, `d_telegraph`, `d_STDbooth` and `dofiles/table8.do`.
+Source keys in the [deposit](https://doi.org/10.3886/E114855V1) are `Data/DB2.dta`, `d_bank`, `d_postoff`, `d_telegraph`, `d_STDbooth` and `dofiles/table8.do`.
 
 ## Reproduce
 
 From the root, follow the [baseline instructions](../../README.md#reproduce) and run `Rscript --vanilla findings/f003_facility_codes/check.R`. The [script](check.R) rebuilds these results and runs the assertions at the end. The [baseline ledger](../../reproduction/exhibits.csv) distinguishes the source workflow from independent calculations.
 
 [bhalotra](results/bhalotra.csv) · [bhalotra_distances](results/bhalotra_distances.csv)
+
+[Source excerpts and implications](../../evidence/README.md)

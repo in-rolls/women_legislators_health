@@ -8,10 +8,12 @@ Bhalotra and Clots-Figueras study state legislators, outside the village quota c
 
 The source bank definition counts distances of 0–3 km. Code 95 denotes a facility inside the village. The sensitivity to district 1332 appears with either definition. These are independent R calculations of the archived specification. We have not run Stata.
 
-Source keys in the [deposit](../../upstream/icpsr_114855_v1/114855-V1.zip) are `Data/DB2.dta`, `distcode`, `womenclose35prop` and `dofiles/table8.do`.
+Source keys in the [deposit](https://doi.org/10.3886/E114855V1) are `Data/DB2.dta`, `distcode`, `womenclose35prop` and `dofiles/table8.do`.
 
 ## Reproduce
 
 From the root, follow the [baseline instructions](../../README.md#reproduce) and run `Rscript --vanilla findings/f004_facility_support/check.R`. The [script](check.R) rebuilds these results and runs the assertions at the end. The [baseline ledger](../../reproduction/exhibits.csv) distinguishes the source workflow from independent calculations.
 
 [bhalotra_margin_controls](results/bhalotra_margin_controls.csv) · [bhalotra_omissions](results/bhalotra_omissions.csv) · [bhalotra_support](results/bhalotra_support.csv)
+
+[Source excerpts and implications](../../evidence/README.md)
