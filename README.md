@@ -31,6 +31,10 @@
 
 Only four districts change the instrument. The R bank estimate changes sign when district 1332 is omitted. The printed regression remains unresolved.
 
+[Sensitivity to district controls](https://github.com/in-rolls/women_legislators_health/issues/10) · [PR 12](https://github.com/in-rolls/women_legislators_health/pull/12) · [Files](findings/f005_district_effects/README.md)
+
+Dropping district indicators moves the bank estimate from −11.10 to −1.23 and the community health center estimate from +0.37 to +0.39 in R.
+
 ## Reproduce
 
 Download [ICPSR study 114855, version 1](https://doi.org/10.3886/E114855V1) as a ZIP. Save the unmodified file at `upstream/icpsr_114855_v1/114855-V1.zip` or pass its path to `./reproduction/run.sh`. The [source manifest](upstream/icpsr_114855_v1/114855-V1.zip.source.txt) gives the expected digest. Individual records stay local.
